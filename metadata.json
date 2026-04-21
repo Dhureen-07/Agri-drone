@@ -1,0 +1,6 @@
+{
+  "name": "AgriDrone Mission Control",
+  "description": "AI-powered liquid glass dashboard for agricultural drone mission control and crop analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
